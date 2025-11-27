@@ -1,0 +1,387 @@
+.login{
+  width: 100%;
+  display: flex;
+  height: 100vb;
+
+  .info{
+    width: 50%;
+    background-color: #6C98E2;
+    padding:32px ;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+  .info-container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  h1{
+
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    font-family: 'Cormorant Garamond';
+    color:#060606;
+    margin-bottom: 16px;
+    margin-top: 32px;
+    text-align: center;
+
+  }
+
+  p.resume{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Inter';
+    line-height: 28px;
+    color: #060606a2;
+    margin-bottom: 48px;
+    text-align: center;
+
+  }
+
+  .details{
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+
+
+    h3{
+      font-size: 16px;
+      font-family: 'Inter';
+      font-weight: 600;
+      line-height: 24px;
+      color: #060606
+    }
+
+    p{
+     font-size: 14px;
+      font-family: 'Inter';
+      font-weight: 400;
+      line-height: 20px;
+      color: #060606a9
+    }
+  }
+}
+
+  .form{
+    width: 50%;
+    background-color: #060606;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 58px 136px;
+    overflow-y: scroll;
+
+
+
+    .form-container{
+      background-color: #0B0B0B;
+      border-radius: 14px;
+      padding: 56px 32px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 32px;
+      width: 100%;
+
+     .title{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+
+       h2{
+        font-size: 24px;
+        line-height: 32px;
+        font-family: 'Cormorant Garamond';
+        color: #6C98E2;
+      }
+     }
+
+     .multer{
+      border-radius: 10px;
+      height: 36px;
+      width: 100%;
+      padding: 3px;
+      background-color: #222222;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      a{
+        width: 50%;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        color: #8F8F8F;
+        font-family: 'Inter';
+        cursor: pointer;
+        text-decoration: none;
+        text-align: center;
+
+      }
+
+       a.active{
+        border: 1px solid #161616;
+        border-radius: 8px;
+        background-color: #1616166b;
+        color:#EEEEEE;
+        padding: 5px 0px;
+      }
+     }
+
+
+     form{
+      width: 100%;
+      .camp{
+      width: 100%;
+      margin-bottom: 16px;
+
+      label{
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        color: #EEEEEE;
+        font-family: 'Inter';
+
+
+
+      }
+
+      input{
+        border: none;
+        background-color: #161616;
+        padding: 10px 13px;
+        color: #8F8F8F;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: 'Inter';
+        width: 100%;
+        border: 1px solid #000000;
+        border-radius:8px ;
+
+
+      }
+     }
+
+      .camp-wrapper{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #161616;
+        border: 1px solid #000000;
+        border-radius: 8px;
+        padding: 10px 13px;
+        width: 100%;
+
+        input{
+          all: unset;
+          background-color: none;
+          color: #8F8F8F;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: 'Inter';
+          width: 100%;
+
+        }
+
+        img{
+          width: 16px;
+          height: 16px;
+        }
+
+      }
+
+      button{
+        width: 100%;
+        background-color: #6C98E2;
+        padding: 8px 16px;
+        font-size: 14px;
+        font-weight: 500;
+        font-family: 'Inter';
+        border: none;
+        border-radius: 8px;
+        margin-top: 24px;
+      }
+
+      p{
+        color: #8F8F8F;
+        font-size: 14px;
+        line-height: 20px;
+        font-family: 'Inter';
+        text-align: center;
+        margin-top: 16px;
+        a{
+          color: #6C98E2;
+          text-decoration: none;
+          cursor: pointer;
+        }
+      }
+
+
+      div.acord-lei{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        margin-top: 8px;
+
+        p{
+          margin: 0;
+        }
+      }
+
+      .artist{
+
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 16px;
+
+        input{
+          width: 16;
+          height: 16;
+          border-radius: 4px;
+          border: 1px solid #6C98E2;
+        }
+
+        label{
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 20px;
+          color: #EEEEEE;
+          font-family: 'Inter';
+        }
+
+
+      }
+
+      .artist-camps{
+        border: 1px solid #203A64;
+        background-color: #203a6449;
+        padding: 17px;
+        border-radius: 10px;
+
+        label{
+          margin-bottom: 12px;
+        }
+
+        input{
+          background-color: #16161661;
+        }
+
+        span{
+          color: #8F8F8F;
+          font-size: 12px;
+          font-family: 'Inter';
+          display: block;
+        }
+
+        .acord{
+          display: flex;
+          align-items: center;
+          gap: 8px;
+
+          input{
+            width: 16px;
+            height: 16px;
+          }
+
+          p{
+            text-align: start;
+          }
+
+        }
+
+        .camp{
+          button{
+            background-color: #16161661;
+            text-align: start;
+            padding-top: -10px;
+          }
+
+          .list{
+            display: none;
+          }
+
+          .camp-wrapper{
+            background-color: #16161661;
+          }
+
+          input[type="file"]{
+
+          }
+        }
+
+
+
+        ul{
+          padding: 10px;
+          display: flex;
+          flex-direction: column;
+          gap:6px;
+          background-color: #16161661;
+          list-style: none;
+          border-radius: 8px;
+          margin-top: 10px;
+          color: #EEEEEE;
+
+          li{
+            font-size: 12px;
+            padding: 8px;
+            font-family: 'Inter';
+            border-radius: 4px;
+            &:hover{
+              background-color: #8F8F8F;
+            }
+          }
+        }
+
+
+
+
+
+
+
+      }
+
+
+      .registrar{
+        background-color: #D56E49;
+      }
+
+
+
+    }
+
+
+    }
+
+  }
+
+
+
+
+}
+
+
+
+
+
+.artist-visibility{
+  display: none;
+}
+
+/*@media () {
+  .info-container{
+    display: none;
+  }
+}*/

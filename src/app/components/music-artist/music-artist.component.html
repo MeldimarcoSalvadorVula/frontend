@@ -1,0 +1,39 @@
+<div class="card">
+  <div class="description">
+    <h2>{{titleMusic}}</h2>
+    <div class="details">
+      <span>Enviado em {{publicDate}}</span>
+      <p>{{status}}</p>
+    </div>
+
+  </div>
+
+  <div class="another">
+    <div class="metricas">
+    <div class="metrica">
+      <h3 class="stream">{{streamsMusic}}</h3>
+      <span>Streams</span>
+    </div>
+
+     <div class="metrica">
+      <h3 class="download">{{downloads}}</h3>
+      <span>Downloads</span>
+    </div>
+
+     <div class="metrica">
+      <h3 class="like">{{likes}}</h3>
+      <span>Likes</span>
+    </div>
+  </div>
+
+  <div class="button" (click)="showActions()">
+    <img src="assests/3-pointers.svg" alt="">
+  </div>
+
+  <ul [class.list] = "list">
+      <li>Editar Detalhes</li>
+      <li>Ver analises</li>
+      <li class="remover">Remover</li>
+    </ul>
+  </div>
+</div>

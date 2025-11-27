@@ -1,0 +1,127 @@
+<div class="login">
+  <div class="info">
+
+    <div class="info-container">
+    <img src="assests/symbol-login.svg" alt="" width="64" height="64">
+
+    <h1>Louvor que une corações</h1>
+    <p class="resume">Junte-se à comunidade Gospel Angola Hub e
+    descubra a música que inspira, eleva e transforma
+    vidas.</p>
+    </div>
+
+     <div class="details">
+      <img src="assests/Background-symbol.svg" alt="">
+      <div class="info-details">
+        <h3>Música Autêntica</h3>
+        <p>Artistas gospel angolanos de qualidade</p>
+      </div>
+    </div>
+
+    <div class="details">
+      <img src="assests/Background-symbol.svg" alt="">
+      <div class="info-details">
+        <h3>Comunidade Espiritual</h3>
+        <p>Conecte-se com outros ouvintes</p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="form">
+
+    <div class="form-container">
+      <div class="title">
+      <img src="assests/symbol-login.svg" alt="" width="24" height="24">
+      <h2>Gospel Angola</h2>
+      </div>
+
+    <div class="multer">
+      <a routerLink="/login" >Entrar</a>
+      <a routerLink="/signup" class="active">Registrar</a>
+    </div>
+
+
+     <form [formGroup]="singupForm">
+
+
+        <div class="camps" >
+            <div class="camp">
+              <label for="">Email</label>
+            <input name="email" formControlName="email" type="email" placeholder="seu@email.com">
+            </div>
+
+            <div class="camp">
+              <label for="">Nome de usuario</label>
+              <input name="username" formControlName="username" type="text" placeholder="seu_username">
+            </div>
+
+            <div class="camp">
+              <label for="">Senha</label>
+              <div class="camp-wrapper">
+                <input name="password" formControlName="password" type="password" placeholder="............" #password>
+                <img src="assests/eye.svg" alt="" #eyePassword (click)="showPasword(password)">
+              </div>
+            </div>
+
+            <div class="artist">
+                <input type="checkbox" (change)="verifyArtist()" #artist>
+                <label for="">Sou um Artista Gospel</label>
+            </div>
+
+            <div class="artist-camps" *ngIf="isArtist">
+              <div class="camp">
+                <label for="">Nome Artístico</label>
+                <input name="artistName" formControlName="artistName" type="text" placeholder="Seu nome artistico">
+              </div>
+
+              <div class="camp">
+                <label for="">Bio</label>
+              <input name="bio" type="text" formControlName="bio" placeholder="Fale sobre você">
+              </div>
+
+              <div class="camp">
+                <label for="">Gênero Musical</label>
+                <div class="camp-wrapper" (click)="showList()">
+                    <input name="genero" formControlName="genero" [value]="" placeholder="Selecione um gênero" #genero  required>
+                    <img src="assests/chevron-down.svg" alt="">
+                </div>
+
+                <ul [class.list] = "list">
+                  <li (click)="updateCategory($event)">Louvor</li>
+                  <li (click)="updateCategory($event)">Adoração</li>
+                  <li (click)="updateCategory($event)">Contemporâneo</li>
+                  <li (click)="updateCategory($event)">Tradicional</li>
+                  <li (click)="updateCategory($event)">Infantil</li>
+                  <li (click)="updateCategory($event)">Instrumental</li>
+                </ul>
+              </div>
+
+              <div class="camp">
+                <label for="">Upload de Prova de Autoria</label>
+                <input name="prova" formControlName="prova" type="file" name="" id="" placeholder="Insira a sua prova de artista" required>
+                <span>Máx 10MB (áudio, vídeo ou documento)</span>
+              </div>
+
+              <div class="acord">
+                <input type="checkbox" name="" id="" #acordo required>
+                <p>Declaro que sou o proprietário ou detentor dos direitos
+                  autorais do conteúdo que vou compartilhar</p>
+              </div>
+            </div>
+
+              <div class="acord-lei">
+                  <input type="checkbox" name="" id="" #acordoLei required>
+                  <p>Aceito os <a href="">termos de serviço</a> e <a>política de privacidade</a></p>
+              </div>
+              <button class="registrar" type="submit">Registrar</button>
+
+              <p class="alternativa">Já tem uma conta? <a>Entre</a></p>
+        </div>
+
+     </form>
+
+    </div>
+  </div>
+</div>

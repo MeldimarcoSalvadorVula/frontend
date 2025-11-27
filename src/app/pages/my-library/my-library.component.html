@@ -1,0 +1,78 @@
+<div class="navBar">
+  <app-navbar></app-navbar>
+</div>
+
+<section>
+
+    <h1>Bem-vindo, {{username}}!</h1>
+    <p>Aproveite suas músicas favoritas e descubra novos artistas</p>
+
+
+    <div class="cards-info">
+
+      <div class="card-info">
+          <app-card-painel [value]="3" description="PlayLists Criadas"></app-card-painel>
+      </div>
+      <div class="card-info">
+        <app-card-painel [value]="3" description="Artistas Seguidos"></app-card-painel>
+      </div>
+
+      <div class="card-info">
+          <app-card-painel [value]="3" description="Musicas Ouvidas Hoje"></app-card-painel>
+      </div>
+    </div>
+
+  <div class="actions">
+    <button [class.active]="section==='playlists'" (click)="alternarSection('playlists')">Playlists</button>
+    <button [class.active]="section==='artistas'"  (click)="alternarSection('artistas')">Artistas Seguidos</button>
+    <button [class.active]="section==='historico'"  (click)="alternarSection('historico')">Histórico</button>
+  </div>
+
+
+
+    @if(section == "playlists"){
+      <div class="header">
+        <h2>Minhas Playlists</h2>
+        <button>
+          <img src="assests/plus.svg" alt="">
+          Nova Playlist
+        </button>
+      </div>
+
+      <div class="playlists">
+          <app-card-playlist image="assests/capa.jpg" title="Minhas Favoritas" [quantity]="12" ></app-card-playlist>
+          <app-card-playlist image="assests/capa.jpg" title="Louvor Matinal" [quantity]="8"></app-card-playlist>
+          <app-card-playlist image="assests/capa.jpg" title="Reflexão Noturna" [quantity]="15"></app-card-playlist>
+      </div>
+
+
+    }@else if (section == "artistas") {
+      <h2>Artistas Seguidos</h2>
+
+      <div class="playlists">
+        <app-artist-folowed category="Louvor"
+        image="assests/capa.jpg"
+        name="Maria Silva"
+        [seguidores]="5200">
+        </app-artist-folowed>
+
+      </div>
+
+    }@else if (section == "favoritas") {
+      <h2>Musicas Fovoritas</h2>
+
+        <app-favorite-music></app-favorite-music>
+
+    }@else if(section == "historico"){
+      <h2>Histórico de Audição</h2>
+       <div class="cards">
+        <div class="card">
+           <app-historic-card author=" João Santos" fotoPath="assests/capa.jpg" title="Graça Divina"></app-historic-card>
+        </div>
+
+         <div class="card">
+           <app-historic-card author=" João Santos" fotoPath="assests/capa.jpg" title="Graça Divina"></app-historic-card>
+        </div>
+       </div>
+    }
+</section>

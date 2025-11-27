@@ -1,0 +1,103 @@
+<div class="navBar">
+  <app-navbar></app-navbar>
+</div>
+
+<section>
+
+  <audio src="assests/Jessé Aguiar _ Alívio [Clipe Oficial] [JgLFoArntlI].mp3"
+  (timeupdate)="actualizarTime()"
+  (loadedmetadata)="DefineTime()"
+  #audio></audio>
+
+  <div class="container-music">
+    <div class="music">
+      <h1>Tocador de Música</h1>
+      <div class="music-details">
+        <div class="info">
+          <img [src]="musicCapa" alt="">
+          <h2>{{title}}</h2>
+          <span>{{author}}</span>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="playlist">
+      <h3>Playlist</h3>
+
+      <div class="musics">
+        <div class="item-playlist">
+          <app-card-playlist-info [active]="true"></app-card-playlist-info>
+        </div>
+
+        <div class="item-playlist">
+          <app-card-playlist-info></app-card-playlist-info>
+        </div>
+
+        <div class="item-playlist">
+          <app-card-playlist-info></app-card-playlist-info>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+  <div class="music-player">
+    <div class="bar-container">
+      <span class="minutes" #currentTime>{{actualTime}}</span>
+      <div class="bar">
+        <input #progressMusic type="range" class="progress-bar" value="0" (input)="InputSlider()">
+      </div>
+      <span class="music-time" #totalTime>{{musicTime}}</span>
+    </div>
+
+    <div class="actions-buttons">
+      <div class="info">
+          <img [src]="musicCapa" alt="">
+        <div class="details">
+           <h2>{{title}}</h2>
+           <span>{{author}}</span>
+        </div>
+
+      </div>
+
+      <div class="buttons">
+       <div class="controls">
+            <img src="/assests/left.svg" alt="" class="left" #left>
+            <div class="play" (click)="modifyStateMusic()">
+              <img src="assests/play.svg" alt="" #play width="16px" height="16px">
+            </div>
+            <img src="/assests/right.svg" alt="" class="right" #right>
+       </div>
+
+        <div class="social-buttons">
+          <button class="heart">
+            <img src="/assests/heart-black.svg" alt="">
+          </button>
+
+          <button class="download">
+            <img src="/assests/download-black.svg" alt="">
+          </button>
+
+          <button class="denuncia">
+            <img src="/assests/denuncia-black.svg" alt="">
+          </button>
+
+
+          <div class="volume">
+            <img src="/assests/audio.svg" alt="">
+             <input class="volume-bar" type="range"  min="0" max="100" value="50" (input)="setVolume()" #volume >
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+</section>

@@ -1,0 +1,76 @@
+<div class="login">
+  <div class="info">
+
+    <div class="info-container">
+    <img src="assests/symbol-login.svg" alt="" width="64" height="64">
+
+    <h1>Louvor que une corações</h1>
+    <p class="resume">Junte-se à comunidade Gospel Angola Hub e
+    descubra a música que inspira, eleva e transforma
+    vidas.</p>
+    </div>
+
+     <div class="details">
+      <img src="assests/Background-symbol.svg" alt="">
+      <div class="info-details">
+        <h3>Música Autêntica</h3>
+        <p>Artistas gospel angolanos de qualidade</p>
+      </div>
+    </div>
+
+    <div class="details">
+      <img src="assests/Background-symbol.svg" alt="">
+      <div class="info-details">
+        <h3>Comunidade Espiritual</h3>
+        <p>Conecte-se com outros ouvintes</p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="form">
+
+    <div class="form-container">
+      <div class="title">
+      <img src="assests/symbol-login.svg" alt="" width="24" height="24">
+      <h2>Gospel Angola</h2>
+      </div>
+
+    <div class="multer">
+      <a class="active" routerLink="/login">
+          Entrar
+      </a>
+
+      <a routerLink="/signup" >
+         Registrar
+      </a>
+    </div>
+
+
+     <form [formGroup]="loginForm">
+            <div class="camps">
+          <div class="camp">
+            <label for="">Email</label>
+          <input name="email" formControlName="email" type="email" placeholder="seu@email.com">
+          </div>
+
+          <div class="camp">
+            <label for="">Senha</label>
+            <div class="camp-wrapper">
+              <input name="password" formControlName="password" type="password" placeholder="............" #password>
+              <img src="assests/eye.svg" alt="" #eyePassword (click)="showPasword(password)">
+            </div>
+          </div>
+
+
+            <button>Entrar</button>
+
+            <p class="alternativa">Não tem uma conta? <a (click)="alterarForm('signup', $event)">Regista-se</a></p>
+          </div>
+
+     </form>
+
+    </div>
+  </div>
+</div>

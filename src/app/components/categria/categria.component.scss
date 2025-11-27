@@ -1,0 +1,45 @@
+.card{
+  background-color: #0B0B0B;
+  border-radius: 14px;
+  border: 0.8px solid #222222 ;
+  padding-top: 25px;
+  width: 100%;
+  font-family: 'Inter';
+  display: flex;
+  flex-direction: column;
+
+  .categ{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 8px;
+    height: 128px;
+    background-position: center; /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Impede a imagem de se repetir caso ocupe pouco espaço */
+
+    /* A Mágica: Garante que a imagem inteira caiba dentro do container */
+   /* background-size: contain;*/
+     background-size: cover;
+    width: 100%;
+
+
+    h3{
+      color: #FFFFFF;
+      line-height: 24px;
+      font-size: 16px;
+      font-weight: 600;
+
+    }
+  }
+
+  span{
+    font-size: 12px;
+    line-height: 16px;
+    font-family: 500;
+    color: #8F8F8F;
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 33px;
+  }
+
+}

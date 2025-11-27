@@ -1,0 +1,131 @@
+section{
+  width: 100%;
+  padding: 32px 112px;
+  background-color: #060606;
+  height: 100%;
+
+  h1{
+    color: #6C98E2;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    font-family: 'Cormorant Garamond';
+    margin-bottom:8px ;
+  }
+
+  h2{
+    font-family: 'Cormorant Garamond';
+    font-weight: bold;
+    font-size: 24px;
+    line-height: 32px;
+    color:#6C98E2;
+    margin-bottom: 24px;
+  }
+
+  p{
+    font-size: 18px;
+    line-height: 28px;
+    color: #8F8F8F;
+    font-weight: 500;
+    font-family: 'Inter';
+    margin-bottom: 48px;
+  }
+
+  .cards-info{
+    width: 100%;
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+
+  .actions{
+
+    border-radius: 10px;
+    background-color: #222222;
+    font-family: 'Inter';
+    gap: 9px;
+    margin-bottom: 24px;
+   display: inline-block;
+   padding: 8px 12px;
+
+    button{
+      all: unset;
+      font-size: 14px;
+      line-height: 20px;
+      font-family: 600;
+      color: #8F8F8F;
+      padding: 4.5px 9px;
+    }
+
+    button.active{
+      border: 0.8px solid #161616;
+      border-radius: 8px;
+      background-color: #1616166f;
+      color: #EEEEEE;
+    }
+
+  }
+
+  .header{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 51px;
+
+    h2{
+      font-family: 'Cormorant Garamond';
+      font-size: 24px;
+      line-height: 32px;
+      font-weight: 700;
+      color: #6C98E2;
+      margin: 0;
+    }
+
+    button{
+      height: 36px;
+      padding: 8px 12px;
+      display:flex ;
+      gap: 12px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      background-color: #D56E49;
+      font-size: 14px;
+      font-weight: 500;
+      font-family: 'Inter';
+      color: #060606;
+
+      img{
+        width: 16px;
+        height: 16px;
+      }
+   }
+
+
+
+
+  }
+
+  .playlists{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 24px;
+  }
+
+
+    .cards{
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+
+      .card{
+        width: 100%;
+      }
+    }
+
+
+
+}

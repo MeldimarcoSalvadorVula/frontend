@@ -1,0 +1,42 @@
+.card{
+    border: 0.8px solid #22222240;
+    border-radius:14px;
+    background-color: #0B0B0B;
+    padding: 32px;
+    color: #EEEEEE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+
+    .info{
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      justify-content: center;
+      align-items: center;
+
+      h2{
+        
+      }
+    }
+
+    .image{
+        img{
+          width:96px;
+          height: 96px;
+          border-radius: 50%;
+        }
+    }
+
+
+    button{
+      width: 100%;
+      padding: 8px 16px;
+      background-color: #6C98E2;
+      border: none;
+      border-radius: 8px;
+    }
+
+}

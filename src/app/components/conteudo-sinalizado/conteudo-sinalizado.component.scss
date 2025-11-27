@@ -1,0 +1,129 @@
+.conteudo{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 41px 17px;
+  font-family: 'Inter';
+  background-color: #0B0B0B;
+  border:0.8px solid #222222;
+  border-radius: 14px;
+
+  .info{
+
+
+    .principal-details{
+       margin-bottom: 8px;
+       h3{
+       font-family: 'Inter';
+        font-weight: 800;
+        font-size: 18px;
+        line-height: 28px;
+        color: #EEEEEE;
+    }
+
+      p{
+        color:#8F8F8F;
+        font-size: 14px;
+        font-weight: 600;
+        font-family: 'Inter';
+        line-height: 20px;
+      }
+    }
+
+    .details{
+       display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+
+      span{
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 16px;
+        padding: 4px 8px;
+        color: #C10007;
+        background-color: #fb2c3649;
+        border-radius: 4px;
+      }
+      p{
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 600;
+        color: #8F8F8F;
+      }
+      .relatorios{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+
+        img{
+          width: 16px;
+          height: 16px;
+        }
+
+
+      }
+
+    }
+  }
+
+  .buttons-actions{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+
+
+      button.btn-details{
+        padding: 0px 12px;
+        border: 0.8px solid #222222;
+        background-color: #060606;
+        border-radius: 8px;
+        color: #EEEEEE;
+        line-height: 20px;
+        font-size: 14px;
+        font-family: 500;
+        height: 32px;
+      }
+
+      button.btn-manter{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        border: none;
+        background-color: #00A63E;
+        color: #060606;
+        border-radius: 8px;
+        height: 32px;
+        padding: 0px 10px;
+
+         img{
+          width: 16px;
+          height: 16px;
+        }
+      }
+
+      button.btn-remover{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        border:none;
+        padding: 0px 10px;
+        background-color: #E7000B;
+        color: #FFFFFF;
+        height: 32px;
+        border-radius: 8px;
+
+       img{
+          width: 16px;
+          height: 16px;
+        }
+      }
+
+    }
+
+
+}

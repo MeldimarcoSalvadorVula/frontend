@@ -1,0 +1,71 @@
+<div class="navBar">
+  <app-navbar></app-navbar>
+</div>
+
+<section>
+  <h1>Painel de Administração</h1>
+  <p>Gerenciar plataforma, usuários e conteúdo</p>
+
+  <div class="cards">
+    <div class="card">
+      <app-card-artist-painel title="Total de Usuários"
+      [value]="totalUsers"
+      icon="assests/user-orange.svg">
+
+      </app-card-artist-painel>
+    </div>
+    <div class="card">
+      <app-card-artist-painel
+      title="Músicas no Catálogo"
+      [value]="totalMusics"
+      icon="assests/song.svg">
+
+      </app-card-artist-painel>
+    </div>
+    <div class="card">
+      <app-card-artist-painel
+      title="Conteúdo Sinalizado"
+      [value]="sinalizedContent"
+      icon="assests/danger-red.svg">
+
+      </app-card-artist-painel>
+    </div>
+    <div class="card">
+      <app-card-artist-painel
+      title="Usuários Verificados"
+      [value]="verifiedUsers"
+      icon="assests/check-green.svg">
+    </app-card-artist-painel>
+    </div>
+  </div>
+
+<div class="actions">
+    <button [class.active]="section==='analise'" (click)="alternarSection('analise')">Análises</button>
+    <button [class.active]="section==='pendentes'"  (click)="alternarSection('pendentes')">Usuários Pendentes</button>
+    <button [class.active]="section==='sinalizado'"  (click)="alternarSection('sinalizado')">Conteudo Sinalizado</button>
+    <button [class.active]="section==='gerenciamento'"  (click)="alternarSection('gerenciamento')">Gerenciamento</button>
+</div>
+
+@if(section == "analises"){
+
+}@else if (section == "pendentes") {
+  <h2>Usuários Pendentes de Verificação</h2>
+
+  <div class="cards-pendente">
+    <div class="card-pendente">
+      <app-user-pendent></app-user-pendent>
+    </div>
+  </div>
+
+}@else if (section == "sinalizado") {
+  <h2>Conteúdo Sinalizado para Revisão</h2>
+
+  <div class="cards-pendente">
+    <div class="card-pendente">
+      <app-conteudo-sinalizado></app-conteudo-sinalizado>
+    </div>
+  </div>
+}@else if( section == "Gerenciamento" ) {
+
+}
+</section>

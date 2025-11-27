@@ -1,0 +1,149 @@
+.card{
+  padding: 41px 24px;
+  background-color: #0B0B0B;
+  font-family: 'Inter';
+  display: flex;
+  align-items: center;
+  border-radius: 14px;
+  border: 0.8px solid #222222 ;
+  justify-content: space-between;
+  position: relative;
+
+  .description{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    h2{
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 28px;
+      color: #EEEEEE;
+    }
+
+    .details{
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      span{
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 20px;
+        color: #8F8F8F;
+      }
+
+      p{
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 16px;
+        padding: 4px 8px;
+        background-color: #00c95054;
+        color: #008236;
+        border-radius: 4px;
+      }
+    }
+
+  }
+
+  .another{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+
+    .metricas{
+       display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+
+      .metrica{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+
+        h3{
+          font-size: 20px;
+          font-weight: bold;
+          line-height: 28px;
+        }
+
+        span{
+          font-size: 12px;
+          color: #8F8F8F;
+        }
+
+        h3.stream{
+          color: #6C98E2;
+        }
+
+        h3.download{
+          color: #D56E49;
+        }
+
+        h3.like{
+          color: oklch(0.645 0.246 16.439);
+;
+        }
+
+
+      }
+    }
+
+    .button{
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .button:hover{
+      background-color: #D56E49;
+
+
+    }
+
+    ul{
+      padding: 4px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border: 0.8px solid #22222263;
+      background-color: #060606;
+      border-radius: 8px;
+      list-style: none;
+      position: fixed;
+      top: 450px;
+      right: 110px;
+      height: 128px;
+
+
+      li{
+        padding: 6px 8px;
+        font-size: 14px;
+        color: #EEEEEE;
+        font-weight: 600;
+        border-radius: 4px;
+
+      }
+
+      .remover{
+        color: #E7000B;
+      }
+
+      li:hover, li.remover:hover{
+        background-color: #D56E49;
+        color: #060606;
+      }
+    }
+
+    ul.list{
+      display: none;
+    }
+  }
+
+}

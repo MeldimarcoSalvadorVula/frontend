@@ -1,0 +1,15 @@
+<div class="card">
+ <a href="" class="">
+   <div class="img" [ngStyle]="{'background-image': getBackground()}">
+    <div class="player">
+      <div class="play">
+          <img src="assests/play-fill-blue.svg" alt="">
+      </div>
+    </div>
+  </div>
+ </a>
+  <div class="info">
+    <h2>{{title}}</h2>
+  <p>{{quantity}} {{quantity > 1 ? "musicas" : "musicas"}}</p>
+  </div>
+</div>

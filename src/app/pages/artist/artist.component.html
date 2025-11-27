@@ -1,0 +1,125 @@
+<div class="navbar">
+  <app-navbar></app-navbar>
+</div>
+
+<section>
+  <h1>Painel do Artista</h1>
+  <p>Gerenciar suas músicas, ver análises e conectar-se com seus seguidores</p>
+
+  <div class="cards">
+    <div class="card">
+      <app-card-artist-painel title="Total de Streams" [value]="totalStreams" icon="assests/up.svg"></app-card-artist-painel>
+    </div>
+
+    <div class="card">
+       <app-card-artist-painel title="Downlaods" [value]="totalDownlaods" icon="assests/download-orange.svg" ></app-card-artist-painel>
+    </div>
+
+    <div class="card">
+     <app-card-artist-painel title="Seguidores" [value]="folowers" icon="assests/user-orange.svg"></app-card-artist-painel>
+    </div>
+
+    <div class="card">
+      <app-card-artist-painel title="Músicas Publicadas" [value]="totalMusics" icon="assests/song.svg" ></app-card-artist-painel>
+    </div>
+  </div>
+
+
+
+  <div class="actions">
+    <button [class.active]="section==='analise'" (click)="alternarSection('analise')">Análises</button>
+    <button [class.active]="section==='MyMusics'"  (click)="alternarSection('MyMusics')">Minhas Músicas</button>
+    <button [class.active]="section==='sendMusic'"  (click)="alternarSection('sendMusic')">Enviar Músicas </button>
+  </div>
+
+  @if(section === 'analise'){
+
+
+
+
+  }@else if(section === 'MyMusics'){
+    <div class="musics">
+        <h2>Minhas Músicas</h2>
+      <div class="cards">
+        <div class="card">
+          <app-music-artist></app-music-artist>
+        </div>
+      </div>
+    </div>
+
+  }@else if (section === 'sendMusic') {
+
+    <div class="form">
+        <h2>Enviar Nova Música</h2>
+
+        <form [formGroup] = "musicForm" >
+          <div class="input-file">
+            <img src="assests/upload.svg" alt="">
+
+            <div class="info">
+                <p>Arraste o arquivo de áudio ou clique para selecionar</p>
+                <span>MP3, WAV ou FLAC até 100MB</span>
+            </div>
+
+            <div class="file">
+              Selecionar Arquivo
+              <input type="file" name="music" formControlName="music" required #music accept=".mp3" (input)="showform()">
+            </div>
+
+            <span></span>
+          </div>
+
+
+          <div class="info-form" [class.listform] = "listform">
+            <h2>Informações da Música</h2>
+            <label for="">Título da Música</label>
+            <input type="text" placeholder="Titulo da sua música" required formControlName ="titleMusic">
+
+            <label for="">Descrição</label>
+            <textarea name="description" id="" required placeholder="Descreva sua música" formControlName = "description"></textarea>
+
+            <div class="aline">
+              <div class="genero">
+                <label for="">Gênero</label>
+                <div class="input-wrapper" (click)="showList()">
+                  <input  type="text" name="genero" id=""  formControlName="genero" #genero>
+                  <img src="assests/chevron-down.svg" alt="">
+                </div>
+
+                <ul [class.list] = "list">
+                  <li (click)="updateCategory($event)">Louvor</li>
+                  <li (click)="updateCategory($event)">Adoração</li>
+                  <li (click)="updateCategory($event)">Contemporâneo</li>
+                  <li (click)="updateCategory($event)">Tradicional</li>
+                  <li (click)="updateCategory($event)">Infantil</li>
+                  <li (click)="updateCategory($event)">Instrumental</li>
+                </ul>
+              </div>
+
+              <div class="duration">
+                <label for="">Duração (mm:ss)</label>
+                <input type="text" name="duration" id=""  formControlName="duration">
+              </div>
+            </div>
+
+            <div class="confirm">
+              <input type="checkbox" name="" id="">
+              <span>Confirmo que sou o detentor dos direitos autorais desta música e tenho permissão para publicá-la.</span>
+            </div>
+
+            <div class="buttons">
+              <button class="public">
+                Publicar Música
+              </button>
+
+              <button (click)="showform()" class="cancelar">
+                Cancelar
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+  }
+
+
+</section>

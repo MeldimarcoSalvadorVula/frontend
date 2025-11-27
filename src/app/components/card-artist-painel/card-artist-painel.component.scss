@@ -1,0 +1,35 @@
+.card{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0B0B0B;
+  border: 0.8px solid #222222 ;
+  justify-content: space-between;
+  font-family: 'Inter';
+  border-radius: 14px;
+  padding: 49px 25px;
+
+  .info{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    h3{
+      font-size: 14px;
+      line-height: 20px;
+      color: #8F8F8F;
+    }
+
+    span{
+      color: #6C98E2;
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 36px;
+    }
+  }
+
+  img{
+    width: 32px;
+    height: 32px;
+  }
+}

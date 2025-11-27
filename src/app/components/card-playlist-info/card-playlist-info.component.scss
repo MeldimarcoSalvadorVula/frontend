@@ -1,0 +1,30 @@
+div{
+  background-color: #203A64;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 10px;
+  color: #EEEEEE;
+  padding: 12px;
+  h2{
+    font-family: 'Inter';
+    font-size: 14px;
+    font-weight: 900;
+    line-height: 20px;
+  }
+
+  span{
+      font-family: 'Inter';
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 28px;
+    opacity: 0.7;
+  }
+}
+
+
+
+ div.isActive{
+  color: #060606;
+  background-color: #6C98E2;
+}

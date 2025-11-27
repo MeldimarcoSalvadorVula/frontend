@@ -1,0 +1,46 @@
+<div class="card">
+  <a href="">
+    <div class="img" [ngStyle]="{'background-image': getBackground()}">
+        <div class="player">
+          <div class="play">
+              <img src="assests/play-fill-blue.svg" alt="">
+          </div>
+        </div>
+    </div>
+  </a>
+
+
+  <div class="info">
+      <h3>{{title}}</h3>
+    <span class="author">
+      {{author}}
+    </span>
+    <p class="categoria">{{categoria}}</p>
+
+    <div class="actions">
+      <button class="like">
+        <img src="assests/heart.svg" alt="">
+        <span>Like</span>
+      </button>
+
+      <button class="download">
+        <img src="assests/download.svg" alt="">
+        <span>Download</span>
+      </button>
+
+      <button class="denuncia" (click)="showActionsDenenuncias()">
+        <img src="assests/denuncia.svg" alt="">
+      </button>
+    </div>
+
+    <div class="denuncias" [class.hide] = "denuncia" >
+      <h4>Denunciar por:</h4>
+      <ul>
+        <li>Conteudo Imprópio</li>
+        <li>Direitos Autorais</li>
+        <li>Spam</li>
+      </ul>
+      <button (click)="showActionsDenenuncias()">Cancelar</button>
+    </div>
+  </div>
+</div>

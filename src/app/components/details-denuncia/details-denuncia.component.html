@@ -1,0 +1,70 @@
+<div class="card">
+  <h2>{{title}}</h2>
+
+  <div class="info-basic">
+    <h3>Informações da Música</h3>
+    <div class="container">
+       <div class="lado">
+        <p>Artista</p>
+        <span>{{artistName}}</span>
+      </div>
+
+      <div class="lado">
+        <p>Email</p>
+        <span>{{emailArtista}}</span>
+      </div>
+    </div>
+   <div class="container">
+      <div class="lado">
+          <p>Gênero</p>
+          <span>{{generoMusic}}</span>
+      </div>
+      <div class="lado">
+          <p>Duração<p>
+          <span>{{duration}}</span>
+      </div>
+   </div>
+   <div class="lado">
+      <p>Descrição</p>
+      <span>{{description}}</span>
+    </div>
+  </div>
+
+  <div class="Denuncias">
+    <h3>Detahes das Denúncias ({{denuncias.length }} relatórios)</h3>
+    @for (item of denuncias; track $index) {
+      <div class="denuncia">
+        <h4>{{item}}</h4>
+        <p class="origem"> Por {{userDenunciante}} - {{date}}</p>
+    </div>
+    }
+  </div>
+
+  <div class="details">
+    <h2>Detahes da Reclamação</h2>
+    @for (item of details; track $index) {
+      <p>{{item}}</p>
+    }
+  </div>
+
+  <div class="principal-motivo">
+    <p></p>
+  </div>
+
+
+  <div class="buttons-actions">
+    <button>
+      <img src="" alt="">
+      Manter Conteúdo
+    </button>
+    <button>
+      <img src="" alt="">
+      remover Conteúdo
+    </button>
+    <button>
+      Fechar
+    </button>
+  </div>
+</div>
+
+

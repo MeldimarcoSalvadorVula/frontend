@@ -1,0 +1,255 @@
+section{
+  background-color: #060606;
+
+  audio{
+    opacity: 0;
+  }
+
+  .container-music{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    padding: 32px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+
+
+    .music{
+       h1{
+        font-size: 36px;
+        line-height: 40px;
+        font-weight: bold;
+        font-family: 'Cormorant Garamond';
+        color: #6C98E2;
+        margin-bottom: 35px;
+      }
+
+
+
+      .music-details{
+        background-image: linear-gradient(to right bottom, lab(62.1328 0.27144 -42.6767) 0%, oklab(0.650001 0.107246 0.0899904 / 0.5) 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 32px 176px;
+        border-radius: 10px;
+
+        .info{
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          color: #060606;
+
+
+          img{
+            border-radius: 10px;
+            width: 192px;
+            height: 192px;
+          }
+
+          h2{
+            font-size: 30px;
+            font-weight: bold;
+            font-family: 'Cormorant Garamond';
+            line-height: 36px;
+            margin-top: 23px;
+          }
+
+          span{
+            font-weight: 400;
+            line-height: 28px;
+            font-size: 18px;
+            font-family: 'Inter';
+          }
+        }
+      }
+    }
+
+    .playlist{
+
+      h3{
+        font-family: 'Inter';
+        font-size: 20px;
+        line-height: 28px;
+        margin-bottom: 16px;
+        color:#6C98E2;
+        font-weight: 900;
+      }
+
+      .musics{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+
+        .item-playlist{
+          width: 256px;
+        }
+
+      }
+
+
+  }
+  }
+
+
+
+
+  .music-player{
+    width: 100%;
+    background-color: #6C98E2;
+    border: 0.8px solid #06060621;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: #060606;
+    gap: 22px;
+    width: 100%;
+
+    .bar-container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      gap: 8px;
+
+      span{
+        font-size: 12px;
+        font-family: 'Inter';
+        line-height: 16px;
+        width: 26px;
+      }
+
+      .progress-bar{
+
+      /*-webkit-appearance: none;*/
+       /* -moz-appearance: none;*/
+      /*  appearance: none;*/
+         height: 4px;
+       /* background-color: #0606062a;*/
+       background-color: #D56E49;
+        /*flex-grow: 1;*/
+        width: 547px;
+        border-radius: 26843500px;
+        -webkit-transition: 0.2s;
+        transition: opacity 0.2s;
+
+      }
+
+      .progress-bar::-webkit-slider-thumb{
+        /*-webkit-appearance: none;
+        -moz-appearance: none;*/
+       /* appearance: none;*/
+        width: 15px;
+        height: 15px;
+        background-color: blue;
+        border: 2px solid #6C98E2;
+        cursor: grab;
+        border-radius: 100%;
+
+      }
+
+      .progress-bar:hover{
+        opacity: 1;
+
+      }
+
+    }
+
+    .actions-buttons{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 32px;
+
+
+      .info{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+
+        img{
+          border-radius: 8px;
+          width: 48px;
+          height: 48px;
+        }
+
+        .details{
+          display: flex;
+          flex-direction: column;
+
+
+          h2{
+            font-size: 14px;
+            font-weight: 800;
+            line-height: 20px;
+            font-family: 'Inter';
+            color: #060606;
+          }
+
+          span{
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 16px;
+            font-family: 'Inter';
+            color: #060606a3;
+          }
+        }
+      }
+
+      .buttons{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        .controls{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 16px;
+
+          .play{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width:40px ;
+            height: 40px;
+            background-color: #D56E49;
+            border-radius: 8px;
+          }
+        }
+
+        .social-buttons{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 32px;
+
+          .volume{
+            display: flex;
+            justify-items: center;
+            align-items: center;
+            gap: 8px;
+
+            .volume-bar{
+               height: 4px;
+                background-color: #0606062a;
+                border-radius: 26843500px;
+                width: 70px;
+            }
+          }
+        }
+
+
+      }
+    }
+
+  }
+
+
+}

@@ -1,0 +1,64 @@
+<div class="card">
+  <h2>{{name}}</h2>
+
+  <div class="info-basic">
+    <h3>Informações Básicas</h3>
+    <div class="container">
+      <div class="lado">
+        <p>Email</p>
+      <span>{{email}}</span>
+      </div>
+
+      <div class="lado">
+        <p>Tipo</p>
+      <span>{{categoriaUser}}</span>
+      </div>
+    </div>
+    <div class="lado">
+        <p>Bio</p>
+      <span>{{bio}}</span>
+    </div>
+
+    <div class="lado">
+        <p>gênero</p>
+      <span>{{generoMusic}}</span>
+      </div>
+  </div>
+
+  <div class="documents">
+    <h3>Documentos Enviados</h3>
+    @for (item of items; track $index) {
+      <div class="document">
+        <div class="info-document">
+        <h4>{{nameDocument}}</h4>
+        <p class="filename">{{filename}}</p>
+      </div>
+    </div>
+    }
+  </div>
+
+  <div class="portifolio">
+    <h3>Portifolio</h3>
+    <p>{{portifolio}}</p>
+  </div>
+
+  <div class="redes">
+    <h3>Links Socias</h3>
+  </div>
+
+  <div class="buttons-actions">
+    <button>
+      <img src="" alt="">
+      Aprovar Artista
+    </button>
+    <button>
+      <img src="" alt="">
+      Rejeitar
+    </button>
+    <button>
+      Fechar
+    </button>
+  </div>
+</div>
+
+

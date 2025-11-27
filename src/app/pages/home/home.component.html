@@ -1,0 +1,99 @@
+<section class="home">
+  <div class="navBar">
+  <app-navbar></app-navbar>
+</div>
+
+<main>
+  <div class="initial">
+  <div class="initial-container">
+    <h1>Descubra a Música Gospel Angolana</h1>
+    <p>Ouça, baixe e conecte-se com artistas inspiradores</p>
+    <a>Começar Agora</a>
+  </div>
+</div>
+
+
+<div class="destaques">
+  <h2>Músicas em Destaque</h2>
+  <div class="container">
+    @for (item of items; track $index) {
+      <div class="item">
+        <app-music-destaq></app-music-destaq>
+      </div>
+  }
+  </div>
+</div>
+
+<div class="top-artist">
+  <h2>Top Artistas</h2>
+  <div class="container">
+    @for (item of items; track $index) {
+      <div class="item">
+        <app-top-artist></app-top-artist>
+      </div>
+  }
+  </div>
+</div>
+
+<div class="metricas">
+  <div class="metrica">
+    <img src="assests/up.svg" alt="">
+    <h3>{{totalMusicas - (totalMusicas%10)}}+ Músicas</h3>
+    <p>Catálogo crescente de
+    artistas gospel autênticos</p>
+  </div>
+
+  <div class="metrica">
+    <img src="assests/user-orange.svg" alt="">
+    <h3>{{totalUsers - (totalUsers%10)}}+ Usuários</h3>
+    <p>Comunidade ativa de fãs e
+artistas</p>
+  </div>
+
+  <div class="metrica">
+    <img src="assests/song.svg" alt="">
+    <h3>{{CheckedArtists - (CheckedArtists%10)}}+ Artistas Verificados</h3>
+    <p>Artistas legítimos e
+confiáveis</p>
+  </div>
+
+</div>
+
+<div class="comunidade">
+  <img src="assests/song.svg" alt="">
+  <p class="first">Faça Parte da Comunidade Gospel</p>
+  <p>Crie sua conta e acesse conteúdo exclusivo de artistas gospel angolanos</p>
+  <a routerLink="/singup">
+    Registrar Agora
+  </a>
+</div>
+
+<div class="lists">
+  <ul>
+    <h4>Sobre</h4>
+    <li>Sobre Nós</li>
+    <li>Blog</li>
+  </ul>
+  <ul>
+    <h4>Legal</h4>
+    <li>Termos</li>
+    <li>Privacidade</li>
+  </ul>
+  <ul>
+    <h4>Contacto</h4>
+    <li>Suporte</li>
+    <li>Email</li>
+  </ul>
+  <ul>
+    <h4>Redes</h4>
+    <li>facebook</li>
+    <li>Instagram</li>
+  </ul>
+</div>
+
+<footer>
+  <p>© 2025 Gospel Angola Hub. Todos os direitos reservados.</p>
+</footer>
+
+</main>
+</section>
